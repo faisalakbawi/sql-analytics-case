@@ -1,0 +1,10 @@
+pandas>=2.0
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+asyncpg>=0.29
+matplotlib>=3.8
+nbformat>=5.9
+nbconvert>=7.0
+jupyter
+streamlit>=1.35
+pytest>=8.0
